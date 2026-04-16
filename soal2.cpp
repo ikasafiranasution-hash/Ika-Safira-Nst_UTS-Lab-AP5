@@ -19,7 +19,6 @@ int main() {
             b = fibonacci;
         }
         cout << "output:" << fibonacci;
-        cout << "Suku ke-" << n << " adalah: " << fibonacci;
     }
 
     return 0;
