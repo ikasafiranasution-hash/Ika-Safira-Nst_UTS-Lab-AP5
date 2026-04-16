@@ -47,7 +47,6 @@ int main() {
 
     cout << " = " << jumlah << endl;
 
-
     if (jumlah == angka) {
         cout << "YES, " << angka << " is an Armstrong Number" << endl;
     } else {
