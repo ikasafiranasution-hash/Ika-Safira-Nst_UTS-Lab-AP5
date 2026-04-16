@@ -18,10 +18,10 @@ int main() {
     }
 
     if (hasil == num)
-        cout << num << " adalah Neon Number";
+        cout << num << " Angka Neon";
 
     else
-        cout << num << " bukan Neon Number";
+        cout << num << " Bukan Angka Neon";
 
     return 0;
 }
