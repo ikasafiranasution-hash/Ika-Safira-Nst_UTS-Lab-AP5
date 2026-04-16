@@ -3,7 +3,7 @@ using namespace std;
 
 int main() {
     int angka, temp, digit;
-    int banyakDigit = 0,
+    int banyakDigit = 0;
     int jumlah = 0;
 
     cout << "Input: ";
